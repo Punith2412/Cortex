@@ -1,0 +1,6 @@
+groq
+psutil
+pyperclip
+pillow
+requests
+pyautogui
